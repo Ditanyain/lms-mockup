@@ -1,36 +1,53 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<div align="center">
+  <img src="/public/logo.png" alt="Ditanyain LMS" width="160" />
 
-## Getting Started
+# Ditanyain LMS Mockup
 
-First, run the development server:
+</div>
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## ❓ About This Project
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+**Ditanyain LMS Mockup** is a front-end mockup of a Learning Management System
+designed to showcase how **Ditanyain’s formative assessment system** works when
+embedded directly within the LMS learning flow.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+This project uses mock data and focuses on:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- UI/UX exploration for embedded formative assessment
+- Visualization of learning and assessment flow
+- Exploration of future integration ideas for adaptive assessment
 
-## Learn More
+## 💻 Built With
 
-To learn more about Next.js, take a look at the following resources:
+<img src="https://skillicons.dev/icons?i=nodejs,typescript,nextjs,tailwindcss,md" height="48">
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🚀 Getting Started
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Prerequisites
 
-## Deploy on Vercel
+Before you begin, make sure you have the following installed:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- [Node.js](https://nodejs.org/) (v22 used during development)
+- Node Package Manager (npm)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Installation
+
+1. Clone the repository
+
+   ```bash
+   git clone https://github.com/ditanyain/lms-mockup.git
+   cd lms-mockup
+   ```
+
+2. Install dependencies
+
+   ```bash
+   npm install
+   ```
+
+3. Run the development server
+   ```bash
+   npm run dev
+   ```
+
+Your application should now be running on `http://localhost:3000` by default.
